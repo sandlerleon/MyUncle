@@ -1,5 +1,7 @@
 # MyUncle
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21223570.svg)](https://doi.org/10.5281/zenodo.21223570)
+
 **A compact maintenance-lattice simulation framework** — one discipline-independent physical question, answered with publication-ready numerics and figures:
 
 > *A directionally ordered medium is eroded by a state-dependent flux and restored by repair — when does order persist?*
@@ -65,11 +67,14 @@ Two design choices make this work well: every capability is reachable from one i
 
 ## Citation
 
-If you use MyUncle in academic work, please cite the associated Zenodo deposits (DOIs are listed in each manuscript) or this repository:
+If you use MyUncle in academic work, please cite the Zenodo software archive:
 
 ```
-Sandler, L. (2026). MyUncle: a maintenance-lattice simulation framework.
-https://github.com/sandlerleon/MyUncle
+Sandler, L. (2026). MyUncle: a compact maintenance-lattice framework for
+order-persistence simulations across disciplines (v1.0.0). Zenodo.
+https://doi.org/10.5281/zenodo.21223570
 ```
+
+(Version DOI: `10.5281/zenodo.21223570` · all-versions DOI: `10.5281/zenodo.21223569`)
 
 — Leon Sandler, Independent Researcher
