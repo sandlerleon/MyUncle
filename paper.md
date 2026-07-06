@@ -9,7 +9,7 @@ tags:
   - reproducible research
 authors:
   - name: Leon Sandler
-    orcid: 0000-0000-0000-0000
+    orcid: 0009-0007-4584-808X
     affiliation: 1
 affiliations:
   - name: Independent Researcher, Northbrook, Illinois, United States
