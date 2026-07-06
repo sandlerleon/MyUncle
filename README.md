@@ -44,6 +44,21 @@ python MyUncle_core.py --preset liquid_crystal --analysis bifurcation
 python MyUncle_core.py --reproduce --title "My Title" --subtitle "my subtitle" --preset magnetism_xy
 ```
 
+## Invoking it via Claude (or another AI assistant)
+
+MyUncle is deliberately AI-assistant-friendly: it's a single self-contained file with a stable one-call API, so an assistant that can run code needs no setup beyond the repo itself.
+
+**With Claude Code / Claude Desktop** (anything that can read files and run Python):
+
+1. Clone the repo (or just drop `MyUncle_core.py` in your project).
+2. Ask in plain language, for example:
+   - *“Use MyUncle to generate a draft paper on liquid-crystal order maintenance”* → the assistant calls `reproduce_paper(title, subtitle, preset="liquid_crystal")` and hands you the figure suite + manuscript skeleton.
+   - *“Run MyUncle's finite-size scaling for the magnetism preset and explain the helicity crossing”* → it runs the analysis and interprets the output.
+   - *“Sweep MyUncle's 6000-point grid and find where maintenance efficiency peaks”* → it drives `full_parameter_grid()` (pairs naturally with [GaaR](https://github.com/sandlerleon/GaaR) for search instead of exhaustion).
+3. The convention I use across my own Claude sessions: the phrase **“use MyUncle to …”** is the entire interface — the assistant reads this README plus the module docstring and knows the presets, the analyses, and the one-call entry point.
+
+Two design choices make this work well: every capability is reachable from one importable file (no package install, no config), and results log to plain SQLite/PNG/Markdown artifacts that an assistant can read back and reason about in the same conversation.
+
 ## Companion project
 
 [**GaaR — Goal-Aware Adaptive Regulation**](https://github.com/sandlerleon/GaaR): evolutionary architecture/parameter search on consumer hardware. MyUncle's 6000-point grid is one of GaaR's benchmark landscapes; the pairing (a physics engine that defines fitness landscapes + a search engine that navigates them) is used across my manuscripts.
