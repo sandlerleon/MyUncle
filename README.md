@@ -65,6 +65,8 @@ Two design choices make this work well: every capability is reachable from one i
 
 [**GaaR — Goal-Aware Adaptive Regulation**](https://github.com/sandlerleon/GaaR): evolutionary architecture/parameter search on consumer hardware. MyUncle's 6000-point grid is one of GaaR's benchmark landscapes; the pairing (a physics engine that defines fitness landscapes + a search engine that navigates them) is used across my manuscripts.
 
+[**GaaR-Studio / GaarQA**](https://github.com/sandlerleon/GaaR-Studio): the production-side sibling — the same regulate/evolve loop applied to a live media pipeline, and, as **GaarQA**, used for quality control: each generated artifact is an individual, a judge scores it against a written canon/spec, failures are regenerated with targeted mutations, and stubborn cases escalate instead of looping. It follows the same design contract as MyUncle (one SQLite DB as the only state; resumable, auditable, assistant-friendly) and is invoked the same way — *"use GaarQA to …"*.
+
 ## Citation
 
 If you use MyUncle in academic work, please cite the Zenodo software archive:
